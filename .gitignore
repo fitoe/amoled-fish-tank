@@ -66,3 +66,16 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# ESP-IDF
+/firmware/build/
+/firmware/managed_components/
+/firmware/dependencies.lock
+/firmware/sdkconfig
+/firmware/sdkconfig.old
+
+# Local / private configs
+*.private.*
+.env
+.vscode/
+.DS_Store
